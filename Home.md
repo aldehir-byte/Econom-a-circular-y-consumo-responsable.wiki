@@ -1,2 +1,10 @@
 Welcome to the Econom-a-circular-y-consumo-responsable wiki!
 [Tema 1.html](https://github.com/user-attachments/files/22575970/Tema.1.html)
+[Tema 2.html](https://github.com/user-attachments/files/22575972/Tema.2.html)
+[Tema 3.3.html](https://github.com/user-attachments/files/22575974/Tema.3.3.html)
+[Tema 3.1. Fundamentos de la Agricultura Sostenible y Soberanía Alimentaria.html](https://github.com/user-attachments/files/22575975/Tema.3.1.Fundamentos.de.la.Agricultura.Sostenible.y.Soberania.Alimentaria.html)
+[Tema 3.2.html](https://github.com/user-attachments/files/22575976/Tema.3.2.html)
+[Tema 4.2. Huella hidríca.html](https://github.com/user-attachments/files/22575977/Tema.4.2.Huella.hidrica.html)
+[Tema 4.3 Estrategias para trascender la acción individual e influir en políticas y prácticas colectivas.html](https://github.com/user-attachments/files/22575978/Tema.4.3.Estrategias.para.trascender.la.accion.individual.e.influir.en.politicas.y.practicas.colectivas.html)
+[Tema 4. Ciudadanía Ambiental.html](https://github.com/user-attachments/files/22575979/Tema.4.Ciudadania.Ambiental.html)
+[Tema 4.1. El Poder del Consumidor Tu Huella Ecológica y la Elección Responsable.html](https://github.com/user-attachments/files/22575980/Tema.4.1.El.Poder.del.Consumidor.Tu.Huella.Ecologica.y.la.Eleccion.Responsable.html)
